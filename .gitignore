@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+
+# Archivos de entorno
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Archivos temporales
+tmp/
+temp/
+
+# Archivos de construcción
+dist/
+build/
+
+# Archivos específicos del proyecto
+src/db.json
+
+# Archivos de configuración local
+*.local.json

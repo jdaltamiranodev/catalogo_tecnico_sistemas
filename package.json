@@ -1,0 +1,25 @@
+{
+  "name": "techspecs-manager",
+  "version": "1.0.0",
+  "description": "Aplicación para gestionar especificaciones técnicas de servidores",
+  "main": "public/js/app.js",
+  "scripts": {
+    "start": "live-server public --port=3000",
+    "dev": "live-server public --port=3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tech",
+    "servers",
+    "management",
+    "catalog"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "^0.17.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
